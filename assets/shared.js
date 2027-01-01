@@ -83,7 +83,7 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
 
     </nav>
 
-    <a href="/#cta" class="nav-cta">免費諮詢</a>
+    <a href="https://docs.google.com/forms/d/1gBUqBONLAVbNFwnZsHjjzTGkFWFU5L5I-N5vvJMrFUM/viewform" class="nav-cta" target="_blank" rel="noopener noreferrer">免費健康測評</a>
     <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()" aria-label="選單">
       <span></span><span></span><span></span>
     </button>
@@ -112,28 +112,28 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
     <a href="/service/home-visit.html">到府體驗服務</a>
     <a href="/service/monthly.html">月費追蹤服務</a>
   </div>
-  <a href="/#cta" class="nav-cta" onclick="closeMobileMenu()">免費諮詢</a>
+  <a href="https://docs.google.com/forms/d/1gBUqBONLAVbNFwnZsHjjzTGkFWFU5L5I-N5vvJMrFUM/viewform" class="nav-cta" target="_blank" rel="noopener noreferrer" onclick="closeMobileMenu()">免費 2 分鐘健康測評</a>
 </div>`;
 
   /* ── Footer HTML ── */
   const FOOTER_HTML = `
 <section class="shared-cta">
   <div class="container">
-    <span class="section-label">立即開始</span>
-    <h2 class="section-title reveal">讓數據陪你做更好的<br/>健康選擇</h2>
-    <p class="section-sub reveal">加入極態 LINE OA，預約 HRV 到府健康評估。</p>
+    <span class="section-label">下一步怎麼開始</span>
+    <h2 class="section-title reveal">不確定適不適合？<br/>先花 2 分鐘看自己的狀態</h2>
+    <p class="section-sub reveal">填完免費健康需求測評，極態顧問 24 小時內提供個人化建議；或直接加入官方 LINE（@468cbikl）預約中部到府 HRV 體驗，全程無推銷壓力。</p>
     <div class="cta-actions reveal">
-      <a href="/images/line-oa-qr.png" class="btn-line" target="_blank">
+      <a href="https://docs.google.com/forms/d/1gBUqBONLAVbNFwnZsHjjzTGkFWFU5L5I-N5vvJMrFUM/viewform" class="btn btn-primary" target="_blank" rel="noopener noreferrer" style="padding:15px 32px;font-size:15px;font-weight:700;">📝 免費 2 分鐘健康測評</a>
+      <a href="https://line.me/R/ti/p/%40468cbikl" class="btn-line" target="_blank" rel="noopener noreferrer">
         <svg viewBox="0 0 24 24"><path d="M21.5 10.2c0-4.5-4.5-8.2-10-8.2s-10 3.7-10 8.2c0 4 3.6 7.4 8.4 8.1.3.1.8.2.9.5.1.3 0 .6 0 .9l-.1.9c0 .3-.2 1.1.9.6 1.1-.5 6-3.5 8.2-6 1.5-1.6 2.7-3.7 2.7-6z"/></svg>
-        加入 LINE 預約體驗
+        打開 LINE 預約體驗
       </a>
-      <a href="tel:+886912345678" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,.3);padding:14px 28px;">📞 直接來電</a>
     </div>
     <div class="line-qr-panel reveal">
       <img src="/images/line-oa-qr.png" alt="極態 JITYPE LINE OA QR Code" loading="lazy" decoding="async">
       <div>
-        <strong>掃碼加入 LINE OA</strong>
-        <span>用手機掃描 QR Code，直接加入極態 JITYPE 官方 LINE。</span>
+        <strong>極態官方 LINE：@468cbikl</strong>
+        <span>手機可直接點上方按鈕加入，電腦版可用手機掃碼；加入後傳送「我要預約 HRV」即可由顧問安排。</span>
       </div>
     </div>
   </div>
@@ -166,32 +166,36 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
         </ul>
       </div>
       <div class="footer-col">
-        <h5>聯絡管道</h5>
+        <h5>聯絡與開始</h5>
         <ul>
-          <li><a href="/images/line-oa-qr.png" target="_blank">LINE OA 客服</a></li>
-          <li><a href="https://www.facebook.com/tihy.tw" target="_blank">Facebook 粉專</a></li>
-          <li><a href="https://www.instagram.com/tihy.tw" target="_blank">Instagram</a></li>
-          <li><a href="/images/line-oa-qr.png" target="_blank">LINE 洽詢</a></li>
+          <li><a href="https://docs.google.com/forms/d/1gBUqBONLAVbNFwnZsHjjzTGkFWFU5L5I-N5vvJMrFUM/viewform" target="_blank" rel="noopener noreferrer">2 分鐘健康需求測評</a></li>
+          <li><a href="https://line.me/R/ti/p/%40468cbikl" target="_blank" rel="noopener noreferrer">官方 LINE（@468cbikl）</a></li>
+          <li><a href="https://www.facebook.com/jitypehealth" target="_blank" rel="noopener noreferrer">Facebook 粉專</a></li>
+          <li><a href="https://www.instagram.com/jitype.health/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
       <div>
-        <p>© 2026 極態 JITYPE 有限公司</p>
-        <p class="footer-disclaimer">⚠️ 本網站所有內容僅供日常保健參考，氫氧機非醫療器材，不作為任何疾病之診斷或治療依據。身體不適請諮詢合格醫師。</p>
+        <p>© 2026 極態 JITYPE · 台中 / 彰化 / 南投到府體驗服務</p>
+        <p class="footer-disclaimer">⚠️ 本網站所有內容僅供日常保健參考，氫氧機非醫療器材，不作為任何疾病之診斷或治療依據。身體不適請諮詢合格醫師，效果因人而異。</p>
       </div>
       <div class="footer-links">
-        <a href="#">隱私權政策</a>
-        <a href="#">服務條款</a>
+        <a href="/about.html">關於極態</a>
+        <a href="/knowledge/faq.html">常見問題</a>
       </div>
     </div>
   </div>
 </footer>
 
-<a href="/images/line-oa-qr.png" class="float-line-btn" target="_blank">
+<a href="https://line.me/R/ti/p/%40468cbikl" class="float-line-btn" target="_blank" rel="noopener noreferrer">
   <svg viewBox="0 0 24 24"><path d="M21.5 10.2c0-4.5-4.5-8.2-10-8.2s-10 3.7-10 8.2c0 4 3.6 7.4 8.4 8.1.3.1.8.2.9.5.1.3 0 .6 0 .9l-.1.9c0 .3-.2 1.1.9.6 1.1-.5 6-3.5 8.2-6 1.5-1.6 2.7-3.7 2.7-6z"/></svg>
-  LINE 免費諮詢
-</a>`;
+  LINE 諮詢
+</a>
+<div class="mobile-sticky-cta" aria-label="快速行動列">
+  <a href="https://docs.google.com/forms/d/1gBUqBONLAVbNFwnZsHjjzTGkFWFU5L5I-N5vvJMrFUM/viewform" class="msc-assess" target="_blank" rel="noopener noreferrer">📝 免費健康測評</a>
+  <a href="https://line.me/R/ti/p/%40468cbikl" class="msc-line" target="_blank" rel="noopener noreferrer">💬 LINE 預約諮詢</a>
+</div>`;
 
   /* ── Compute relative root prefix ── */
   var currentScript = document.currentScript;
