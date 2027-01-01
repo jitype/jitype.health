@@ -280,5 +280,71 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
     }
   });
 
+  /* ── Contextual B2C Lead-Gen CTA for Knowledge Articles ── */
+  var isKnowledgeArticle = /\/knowledge\/[^/]+\.html$/i.test(path) &&
+    !/\/(articles|faq)\.html$/i.test(path);
+  if (isKnowledgeArticle) {
+    var FORM_URL = 'https://docs.google.com/forms/d/1gBUqBONLAVbNFwnZsHjjzTGkFWFU5L5I-N5vvJMrFUM/viewform';
+    var LINE_URL = 'https://line.me/R/ti/p/%40468cbikl';
+    var slug = path.toLowerCase();
+    var ctx = {
+      tag: '免費 2 分鐘狀態自測',
+      title: '把文章知識變成自己的數據：先看你的日常恢復缺口',
+      desc: '花 2 分鐘填寫極態《健康需求測評》，顧問將在 24 小時內回覆最值得先關注的 1–2 個生活節奏訊號，全程免費、0 推銷壓力。',
+      btnText: '📝 免費做 2 分鐘健康測評'
+    };
+    if (/600-vs-1200|machine-intro|water-vs-inhalation|vs-antioxidants|h2-vs-h2o/.test(slug)) {
+      ctx = {
+        tag: '選購前必做 · 免費配對',
+        title: '不確定該選 600ml、1200ml 還是隨身款？',
+        desc: '先花 2 分鐘填寫《健康需求測評》，告訴我們你的作息與使用人數，顧問 24 小時內提供最適合你的配置建議，不硬推高價機型。',
+        btnText: '📝 2 分鐘測出適合機型'
+      };
+    } else if (/sleep|hrv|stress|autonomic|rest|executive|business-travel/.test(slug)) {
+      ctx = {
+        tag: '高壓族群自我檢視 · 免費',
+        title: '睡滿還是覺得累？先花 2 分鐘確認你的恢復狀態',
+        desc: '與其靠感覺猜測，不如先完成 2 分鐘《健康需求測評》；顧問 24 小時內回饋你的壓力與睡眠重點，再決定是否需要預約中部到府 HRV 體驗。',
+        btnText: '📝 免費做 2 分鐘健康測評'
+      };
+    }
+
+    // 1. Insert mid-article contextual card before 2nd h2 inside article
+    var articleContainer = document.querySelector('.article-wrap, article, main');
+    if (articleContainer && !document.querySelector('.article-inline-cta')) {
+      var h2s = articleContainer.querySelectorAll('h2');
+      if (h2s.length >= 2) {
+        var inlineCard = document.createElement('aside');
+        inlineCard.className = 'article-inline-cta';
+        inlineCard.innerHTML =
+          '<span class="article-inline-cta-tag">' + ctx.tag + '</span>' +
+          '<h4>' + ctx.title + '</h4>' +
+          '<p>' + ctx.desc + '</p>' +
+          '<div class="article-inline-cta-actions">' +
+            '<a href="' + FORM_URL + '" class="aicta-primary" target="_blank" rel="noopener noreferrer">' + ctx.btnText + '</a>' +
+            '<a href="' + LINE_URL + '" class="aicta-line" target="_blank" rel="noopener noreferrer">💬 LINE 諮詢（@468cbikl）</a>' +
+          '</div>';
+        h2s[1].parentNode.insertBefore(inlineCard, h2s[1]);
+      }
+    }
+
+    // 2. Upgrade end-of-article .article-cta to dual-track (Assessment + LINE)
+    var endCta = document.querySelector('.article-cta');
+    if (endCta) {
+      var oldLinks = endCta.querySelectorAll('a.btn-primary');
+      oldLinks.forEach(function (el) { el.remove(); });
+      var dual = document.createElement('div');
+      dual.className = 'article-cta-dual';
+      dual.innerHTML =
+        '<a href="' + FORM_URL + '" class="btn-primary" target="_blank" rel="noopener noreferrer">' + ctx.btnText + '</a>' +
+        '<a href="' + LINE_URL + '" class="btn-line" target="_blank" rel="noopener noreferrer">打開 LINE 預約體驗</a>';
+      endCta.appendChild(dual);
+      var note = document.createElement('p');
+      note.className = 'article-cta-note';
+      note.textContent = '中部到府 HRV 健康數據評估 60–90 分鐘（NT$3,000，後續購機可全額折抵）· 並非醫療建議，效果因人而異';
+      endCta.appendChild(note);
+    }
+  }
+
 })();
 }
