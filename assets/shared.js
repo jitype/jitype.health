@@ -119,11 +119,11 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
   const FOOTER_HTML = `
 <section class="shared-cta">
   <div class="container">
-    <span class="section-label">下一步怎麼開始</span>
-    <h2 class="section-title reveal">不確定適不適合？<br/>先花 2 分鐘看自己的狀態</h2>
-    <p class="section-sub reveal">填完免費健康需求測評，極態顧問 24 小時內提供個人化建議；或直接加入官方 LINE（@468cbikl）預約中部到府 HRV 體驗，全程無推銷壓力。</p>
+    <span class="section-label">下一步</span>
+    <h2 class="section-title reveal">不確定適不適合？<br/>先花 2 分鐘做個自我檢視</h2>
+    <p class="section-sub reveal">填完免費測評，顧問 24 小時內回覆你的狀態重點；想直接試機，也可以加官方 LINE（@468cbikl）預約中部到府 HRV 體驗。</p>
     <div class="cta-actions reveal">
-      <a href="https://docs.google.com/forms/d/1gBUqBONLAVbNFwnZsHjjzTGkFWFU5L5I-N5vvJMrFUM/viewform" class="btn btn-primary" target="_blank" rel="noopener noreferrer" style="padding:15px 32px;font-size:15px;font-weight:700;">📝 免費 2 分鐘健康測評</a>
+      <a href="https://docs.google.com/forms/d/1gBUqBONLAVbNFwnZsHjjzTGkFWFU5L5I-N5vvJMrFUM/viewform" class="btn btn-primary" target="_blank" rel="noopener noreferrer" style="padding:15px 32px;font-size:15px;font-weight:700;">免費 2 分鐘健康測評</a>
       <a href="https://line.me/R/ti/p/%40468cbikl" class="btn-line" target="_blank" rel="noopener noreferrer">
         <svg viewBox="0 0 24 24"><path d="M21.5 10.2c0-4.5-4.5-8.2-10-8.2s-10 3.7-10 8.2c0 4 3.6 7.4 8.4 8.1.3.1.8.2.9.5.1.3 0 .6 0 .9l-.1.9c0 .3-.2 1.1.9.6 1.1-.5 6-3.5 8.2-6 1.5-1.6 2.7-3.7 2.7-6z"/></svg>
         打開 LINE 預約體驗
@@ -133,7 +133,7 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
       <img src="/images/line-oa-qr.png" alt="極態 JITYPE LINE OA QR Code" loading="lazy" decoding="async">
       <div>
         <strong>極態官方 LINE：@468cbikl</strong>
-        <span>手機可直接點上方按鈕加入，電腦版可用手機掃碼；加入後傳送「我要預約 HRV」即可由顧問安排。</span>
+        <span>手機點上方按鈕直接加好友，電腦版掃碼加入後傳「我要預約 HRV」即可。</span>
       </div>
     </div>
   </div>
@@ -144,7 +144,7 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
     <div class="footer-inner">
       <div>
         <span class="footer-brand-text">極態 <span>JITYPE</span></span>
-        <p class="footer-desc">以數據量化健康改變<br/>以氫氧陪伴日常保健<br/>極態是你忙碌生活中最安靜的守護</p>
+        <p class="footer-desc">高純度氫氧機與 HRV 自律神經評估<br/>台中・彰化・南投到府體驗<br/>用數據陪你做日常健康管理</p>
       </div>
       <div class="footer-col">
         <h5>機型介紹</h5>
@@ -193,8 +193,8 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
   LINE 諮詢
 </a>
 <div class="mobile-sticky-cta" aria-label="快速行動列">
-  <a href="https://docs.google.com/forms/d/1gBUqBONLAVbNFwnZsHjjzTGkFWFU5L5I-N5vvJMrFUM/viewform" class="msc-assess" target="_blank" rel="noopener noreferrer">📝 免費健康測評</a>
-  <a href="https://line.me/R/ti/p/%40468cbikl" class="msc-line" target="_blank" rel="noopener noreferrer">💬 LINE 預約諮詢</a>
+  <a href="https://docs.google.com/forms/d/1gBUqBONLAVbNFwnZsHjjzTGkFWFU5L5I-N5vvJMrFUM/viewform" class="msc-assess" target="_blank" rel="noopener noreferrer">免費健康測評</a>
+  <a href="https://line.me/R/ti/p/%40468cbikl" class="msc-line" target="_blank" rel="noopener noreferrer">LINE 預約諮詢</a>
 </div>`;
 
   /* ── Compute relative root prefix ── */
@@ -288,24 +288,24 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
     var LINE_URL = 'https://line.me/R/ti/p/%40468cbikl';
     var slug = path.toLowerCase();
     var ctx = {
-      tag: '免費 2 分鐘狀態自測',
-      title: '把文章知識變成自己的數據：先看你的日常恢復缺口',
-      desc: '花 2 分鐘填寫極態《健康需求測評》，顧問將在 24 小時內回覆最值得先關注的 1–2 個生活節奏訊號，全程免費、0 推銷壓力。',
-      btnText: '📝 免費做 2 分鐘健康測評'
+      tag: '2 分鐘免費自測',
+      title: '看完文章，想知道自己現在的狀態嗎？',
+      desc: '花 2 分鐘填寫極態《健康需求測評》，顧問 24 小時內會直接回覆你最值得先留意的 1–2 個生活訊號，全程免費、不推銷。',
+      btnText: '免費做 2 分鐘測評'
     };
     if (/600-vs-1200|machine-intro|water-vs-inhalation|vs-antioxidants|h2-vs-h2o/.test(slug)) {
       ctx = {
-        tag: '選購前必做 · 免費配對',
-        title: '不確定該選 600ml、1200ml 還是隨身款？',
-        desc: '先花 2 分鐘填寫《健康需求測評》，告訴我們你的作息與使用人數，顧問 24 小時內提供最適合你的配置建議，不硬推高價機型。',
-        btnText: '📝 2 分鐘測出適合機型'
+        tag: '選機前免費評估',
+        title: '還在猶豫 600ml、1200ml 還是隨身款？',
+        desc: '花 2 分鐘填寫你的作息與使用人數，顧問 24 小時內給你具體配置建議，不用自己猜規格。',
+        btnText: '2 分鐘測出適合機型'
       };
     } else if (/sleep|hrv|stress|autonomic|rest|executive|business-travel/.test(slug)) {
       ctx = {
-        tag: '高壓族群自我檢視 · 免費',
-        title: '睡滿還是覺得累？先花 2 分鐘確認你的恢復狀態',
-        desc: '與其靠感覺猜測，不如先完成 2 分鐘《健康需求測評》；顧問 24 小時內回饋你的壓力與睡眠重點，再決定是否需要預約中部到府 HRV 體驗。',
-        btnText: '📝 免費做 2 分鐘健康測評'
+        tag: '2 分鐘免費自測',
+        title: '睡滿了還是覺得累？先花 2 分鐘看你的恢復缺口',
+        desc: '填完《健康需求測評》後，顧問 24 小時內會整理你的壓力與睡眠重點；覺得有幫助再考慮約中部到府 HRV 體驗。',
+        btnText: '免費做 2 分鐘測評'
       };
     }
 
@@ -322,7 +322,7 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
           '<p>' + ctx.desc + '</p>' +
           '<div class="article-inline-cta-actions">' +
             '<a href="' + FORM_URL + '" class="aicta-primary" target="_blank" rel="noopener noreferrer">' + ctx.btnText + '</a>' +
-            '<a href="' + LINE_URL + '" class="aicta-line" target="_blank" rel="noopener noreferrer">💬 LINE 諮詢（@468cbikl）</a>' +
+            '<a href="' + LINE_URL + '" class="aicta-line" target="_blank" rel="noopener noreferrer">LINE 問顧問（@468cbikl）</a>' +
           '</div>';
         h2s[1].parentNode.insertBefore(inlineCard, h2s[1]);
       }
