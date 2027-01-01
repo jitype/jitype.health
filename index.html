@@ -217,8 +217,8 @@
     }
     .hero-content {
       position: relative; z-index: 2;
-      padding: 80px 24px;
-      max-width: 640px;
+      padding: 64px 24px 128px;
+      max-width: 660px;
     }
     .hero-badge {
       display: inline-flex;
@@ -261,7 +261,7 @@
     .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; }
     .hero-scroll {
       position: absolute;
-      bottom: 140px; left: 50%;
+      bottom: 28px; left: 50%;
       transform: translateX(-50%);
       z-index: 2;
       display: flex;
@@ -703,6 +703,7 @@
       transition: all 0.25s;
     }
     .btn-line:hover { background: #009900; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,185,0,0.35); }
+    .btn-line svg { width: 20px; height: 20px; flex-shrink: 0; }
     .cta-note {
       margin-top: 24px;
       font-size: 13px;
