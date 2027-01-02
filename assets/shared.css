@@ -735,3 +735,10 @@ img.product-showcase {
   color: rgba(255,255,255,.68) !important;
   margin: 14px 0 0 !important;
 }
+
+/* Numbered badge consistency on product/service subpages */
+.use-case-icon, .family-icon, .step-circle, .timeline-h-dot {
+  font-family: 'Noto Serif TC', serif;
+  font-weight: 700;
+  color: var(--orange);
+}
