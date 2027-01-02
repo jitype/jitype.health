@@ -293,7 +293,7 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
       desc: '花 2 分鐘填寫極態《健康需求測評》，顧問 24 小時內會直接回覆你最值得先留意的 1–2 個生活訊號，全程免費、不推銷。',
       btnText: '免費做 2 分鐘測評'
     };
-    if (/600-vs-1200|machine-intro|water-vs-inhalation|vs-antioxidants|h2-vs-h2o/.test(slug)) {
+    if (/600-vs-1200|machine-intro|water-vs-inhalation|vs-antioxidants|h2-vs-h2o|taichung-hydrogen-home-visit-guide|pros-cons-maintenance/.test(slug)) {
       ctx = {
         tag: '選機前免費評估',
         title: '還在猶豫 600ml、1200ml 還是隨身款？',
